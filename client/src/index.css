@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Override react-big-calendar styles to blend with Tailwind */
+.rbc-calendar {
+  font-family: inherit;
+  height: 100%;
+}
+.rbc-toolbar {
+  display: none; /* We use our own Toolbar component */
+}
+.rbc-header {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #6b7280;
+  padding: 6px 0;
+  border-bottom: 1px solid #e5e7eb;
+}
+.rbc-today {
+  background-color: #eff6ff;
+}
+.rbc-off-range-bg {
+  background-color: #fafafa;
+}
+.rbc-event {
+  padding: 2px 4px;
+  font-size: 11px;
+  border-radius: 3px;
+  border: none !important;
+}
+.rbc-event:focus {
+  outline: 2px solid #0078d4;
+  outline-offset: 1px;
+}
+.rbc-show-more {
+  font-size: 11px;
+  color: #0078d4;
+  font-weight: 600;
+}
+.rbc-agenda-view table.rbc-agenda-table {
+  border: none;
+  font-size: 13px;
+}
+.rbc-agenda-view table.rbc-agenda-table thead > tr > th {
+  background: #f9fafb;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #6b7280;
+  padding: 6px 8px;
+}
+.rbc-agenda-date-cell,
+.rbc-agenda-time-cell {
+  white-space: nowrap;
+  color: #6b7280;
+  font-size: 12px;
+}
+.rbc-date-cell {
+  font-size: 13px;
+  font-weight: 500;
+  padding: 4px 6px 2px;
+}
+.rbc-date-cell.rbc-now a {
+  background: #0078d4;
+  color: #fff;
+  border-radius: 50%;
+  width: 24px;
+  height: 24px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
